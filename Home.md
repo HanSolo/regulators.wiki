@@ -5,6 +5,6 @@ There are 3 controls available at the moment
 * ColorRegulator (acts like a color selector and has 2 buttons to switch ON or OFF the light)
 
 Here is a screenshot of the controls...
-![Regulators](https://dl.dropboxusercontent.com/u/84552/Pictures/Regulators.png)
+![Regulators](https://raw.githubusercontent.com/HanSolo/regulators/master/Regulators.png)
 
 
